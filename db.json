@@ -1,0 +1,28 @@
+{
+  "quotes": [
+    {
+      "id": "1",
+      "text": "Code is like humor. When you have to explain it, it's bad.",
+      "author": "Cory House",
+      "category": "funny"
+    },
+    {
+      "id": "2",
+      "text": "Programming isn't about what you know; it's about what you can figure out.",
+      "author": "Chris Pine",
+      "category": "sweet"
+    },
+    {
+      "id": "3",
+      "text": "Darkness is where ideas are born.",
+      "author": "Unknown",
+      "category": "dark"
+    },
+    {
+      "id": "4",
+      "text": "Sarcasm is just one more service I offer.",
+      "author": "Unknown",
+      "category": "sarcastic"
+    }
+  ]
+}
